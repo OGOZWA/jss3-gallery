@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JSS3photo gallery</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>JSS3photo gallery</h1>
+        <p>Upload your favorite wallpapers or download them instantly!</p>
+        
+        <!-- Upload Form Controls Container -->
+        <div class="upload-section">
+            <label for="imageLoader" class="upload-btn">Choose Wallpaper</label>
+            <input type="file" id="imageLoader" accept="image/*">
+        </div>
+    </header>
+
+    <main>
+        <!-- The Dynamic Wallpaper Grid Grid -->
+        <div class="gallery-grid" id="galleryGrid">
+            <!-- Sample Preloaded Wallpapers -->
+            <div class="gallery-item">
+                <img src="https://picsum.photos" alt="Wallpaper 1">
+                <button class="download-btn" onclick="downloadImage('https://picsum.photos', 'wallpaper1.jpg')">Download</button>
+            </div>
+            <div class="gallery-item">
+                <img src="https://picsum.photos" alt="Wallpaper 2">
+                <button class="download-btn" onclick="downloadImage('https://picsum.photos', 'wallpaper2.jpg')">Download</button>
+            </div>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
